@@ -1,0 +1,1 @@
+![CI Status](https://github.com/danielwchas/pythonpipeline/actions/workflows/ci.yml/badge.svg)
