@@ -3,7 +3,6 @@ import os
 
 app = Flask(__name__)
 
-# This is your code, formatted for readability
 HTML_TEMPLATE = """
 <!DOCTYPE html>
 <html>
@@ -47,5 +46,9 @@ HTML_TEMPLATE = """
 def index():
     return render_template_string(HTML_TEMPLATE)
 
+@app.route('/health')
+def health():
+    return {"status": "healthy"}, 200
+    
 if __name__ == "__main__":
     app.run(host='0.0.0.0', port=int(os.environ.get("PORT", 5000)))
