@@ -26,7 +26,7 @@ HTML_TEMPLATE = """
         function draw() {
             ctx.fillStyle = "rgba(0, 0, 0, 0.05)";
             ctx.fillRect(0, 0, w, h);
-            ctx.fillStyle = "rgba(255, 0, 0, 1)";
+            ctx.fillStyle = "rgba(255, 255, 255, 1)";
             ctx.font = "10pt monospace";
 
             p.forEach((v, i) => {
